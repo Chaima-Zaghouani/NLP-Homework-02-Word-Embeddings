@@ -7,7 +7,7 @@ Winter 2026
 
 ### Training
 
-For this assignment I trained two Word2Vec models on the Simple English Wikipedia dataset, which has around 241,000 articles. I used the gensim library to do this. Before training I cleaned up the text a bit lowercased everything and stripped out punctuation — then tokenized it using gensim's simple_preprocess function.
+For this assignment I trained two Word2Vec models on the Simple English Wikipedia dataset, which has around 241,000 articles. I used the gensim library to do this. Before training I cleaned up the text a bit lowercased everything and stripped out punctuation, then tokenized it using gensim's simple_preprocess function.
 
 The first model I trained was CBOW (Continuous Bag of Words). The way it works is it looks at the words around a target word and tries to predict what that target word is. It was faster to train, finishing in about 9 minutes. The second model was Skip-gram, which does the opposite, given a word, it tries to predict the words around it. Skip-gram took longer but is supposed to do better with rare words.
 
@@ -114,7 +114,7 @@ For the age bias, all models showed small positive scores meaning young words le
 
 ### Consequences of Using Biased Embeddings
 
-If you use these embeddings as features in a real machine learning model the bias gets baked in. A hiring tool that uses these embeddings to screen resumes might end up ranking men higher for technical jobs without anyone realizing why. The vectors themselves don't look biased — it only shows up in the downstream predictions. That's what makes it hard to catch and fix. The age bias could also cause problems in systems that recommend content or make decisions about people, since the model would implicitly treat "old" as more negative.
+If you use these embeddings as features in a real machine learning model the bias gets baked in. A hiring tool that uses these embeddings to screen resumes might end up ranking men higher for technical jobs without anyone realizing why. The vectors themselves don't look biased, it only shows up in the downstream predictions. That's what makes it hard to catch and fix. The age bias could also cause problems in systems that recommend content or make decisions about people, since the model would implicitly treat "old" as more negative.
 
 ---
 
@@ -131,7 +131,7 @@ For Model B I went with the Skip-gram embeddings since it showed better results 
 | Model A — TF-IDF | 50,000 | 87.9% |
 | Model B — Averaged Skip-gram | 300 | 79.8% |
 
-Model A was about 8% more accurate but used 50,000 features compared to just 300 for Model B — that's 167 times more.
+Model A was about 8% more accurate but used 50,000 features compared to just 300 for Model B, that's 167 times more.
 
 ### Why the Difference
 
