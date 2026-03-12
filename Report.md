@@ -1,5 +1,4 @@
-# NLP Homework 2: Word Embeddings
-Winter 2026
+# Report
 
 ---
 
@@ -7,7 +6,7 @@ Winter 2026
 
 ### Training
 
-For this assignment I trained two Word2Vec models on the Simple English Wikipedia dataset, which has around 241,000 articles. I used the gensim library to do this. Before training I cleaned up the text a bit lowercased everything and stripped out punctuation, then tokenized it using gensim's simple_preprocess function.
+For this assignment I trained two Word2Vec models on the Simple English Wikipedia dataset, which has around 241,000 articles. I used the gensim library to do this. Before training I cleaned up the text a bit lowercased everything and stripped out punctuation — then tokenized it using gensim's simple_preprocess function.
 
 The first model I trained was CBOW (Continuous Bag of Words). The way it works is it looks at the words around a target word and tries to predict what that target word is. It was faster to train, finishing in about 9 minutes. The second model was Skip-gram, which does the opposite, given a word, it tries to predict the words around it. Skip-gram took longer but is supposed to do better with rare words.
 
@@ -114,7 +113,7 @@ For the age bias, all models showed small positive scores meaning young words le
 
 ### Consequences of Using Biased Embeddings
 
-If you use these embeddings as features in a real machine learning model the bias gets baked in. A hiring tool that uses these embeddings to screen resumes might end up ranking men higher for technical jobs without anyone realizing why. The vectors themselves don't look biased, it only shows up in the downstream predictions. That's what makes it hard to catch and fix. The age bias could also cause problems in systems that recommend content or make decisions about people, since the model would implicitly treat "old" as more negative.
+If you use these embeddings as features in a real machine learning model the bias gets baked in. A hiring tool that uses these embeddings to screen resumes might end up ranking men higher for technical jobs without anyone realizing why. The vectors themselves don't look biased — it only shows up in the downstream predictions. That's what makes it hard to catch and fix. The age bias could also cause problems in systems that recommend content or make decisions about people, since the model would implicitly treat "old" as more negative.
 
 ---
 
@@ -131,13 +130,14 @@ For Model B I went with the Skip-gram embeddings since it showed better results 
 | Model A — TF-IDF | 50,000 | 87.9% |
 | Model B — Averaged Skip-gram | 300 | 79.8% |
 
-Model A was about 8% more accurate but used 50,000 features compared to just 300 for Model B, that's 167 times more.
+Model A was about 8% more accurate but used 50,000 features compared to just 300 for Model B — that's 167 times more.
 
-### Why the Difference
+### Reflection
 
-TF-IDF works well for sentiment because it picks up on specific words that carry strong signal words like "brilliant" or "awful" get high weights. When you average word embeddings you lose that. "not good" and "very good" end up with similar averaged vectors even though they mean opposite things. Word order disappears completely.
+Model A performed better. TF-IDF picks up on specific words that carry strong signa, words like "brilliant" or "awful" get high weights and those are exactly the kinds of words that matter for sentiment. When you average word embeddings you lose all of that. "not good" and "very good" end up with similar averaged vectors even though they mean opposite things. Word order and nuance disappear completely, which hurts a task like sentiment analysis where those things really matter.
 
-That said, 79.8% accuracy with only 300 features is still pretty solid. For a system that needs to process millions of reviews, using 300-dimensional vectors instead of 50,000 is a big practical advantage even if you give up a bit of accuracy.
+That said, I don't think the drop in accuracy means Model B is bad. It got 79.8% using only 300 features instead of 50,000. That's 167 times fewer features for only an 8% drop in accuracy. If you're building something that needs to run on millions of documents, that efficiency gain is huge. Memory, storage, and speed all benefit from smaller feature vectors. So yes, I think the trade-off is worth it depending on what you're building, if speed and scale matter more than squeezing out every percent of accuracy, Model B makes a lot of sense.
+
 
 ---
 
