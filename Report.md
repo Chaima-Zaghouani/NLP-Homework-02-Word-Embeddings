@@ -134,7 +134,7 @@ Model A was about 8% more accurate but used 50,000 features compared to just 300
 
 ### Reflection
 
-Model A performed better. TF-IDF picks up on specific words that carry strong signa, words like "brilliant" or "awful" get high weights and those are exactly the kinds of words that matter for sentiment. When you average word embeddings you lose all of that. "not good" and "very good" end up with similar averaged vectors even though they mean opposite things. Word order and nuance disappear completely, which hurts a task like sentiment analysis where those things really matter.
+Model A performed better. TF-IDF picks up on specific words that carry strong signal, words like "brilliant" or "awful" get high weights and those are exactly the kinds of words that matter for sentiment. When you average word embeddings you lose all of that. "not good" and "very good" end up with similar averaged vectors even though they mean opposite things. Word order and nuance disappear completely, which hurts a task like sentiment analysis where those things really matter.
 
 That said, I don't think the drop in accuracy means Model B is bad. It got 79.8% using only 300 features instead of 50,000. That's 167 times fewer features for only an 8% drop in accuracy. If you're building something that needs to run on millions of documents, that efficiency gain is huge. Memory, storage, and speed all benefit from smaller feature vectors. So yes, I think the trade-off is worth it depending on what you're building, if speed and scale matter more than squeezing out every percent of accuracy, Model B makes a lot of sense.
 
@@ -153,6 +153,3 @@ The hardest part technically was the numpy/scipy version conflict. gensim and we
 
 Overall this assignment changed how I think about word embeddings. They're not just lookup tables, they're snapshots of how language is used, biases and all.
 
-### Note on AI Tool Usage
-
-I used Claude (Anthropic) during this assignment to help debug version errors and structure the notebook cells. All code was run and tested by me, and the analysis in this report is my own.
