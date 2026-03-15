@@ -1,4 +1,4 @@
-# NLP-Homework-02-Word-Embeddings
+# NLP Homework 2: Word Embeddings
 
 Course: Natural Language Processing
 Semester: Winter 2026
@@ -7,7 +7,7 @@ Semester: Winter 2026
 
 ## Overview
 
-This repository contains my work for NLP Homework 2, which explores word embeddings, how they represent meaning, how they compare to sparse methods, and what social biases they encode.
+This repository contains my work for NLP Homework 2, which explores word embeddings — how they represent meaning, how they compare to sparse methods, and what social biases they encode.
 
 ## Repository Structure
 
@@ -16,7 +16,7 @@ This repository contains my work for NLP Homework 2, which explores word embeddi
 ├── Report.md           ← full written report
 └── Code/
     ├── README.md       ← how to run the code
-    └── HW02_Word_Embeddings.ipynb   ← main Jupyter notebook
+    └── HW02_Word_Embeddings.ipynb   ← main Google Colab notebook
 ```
 
 ## What This Assignment Covers
