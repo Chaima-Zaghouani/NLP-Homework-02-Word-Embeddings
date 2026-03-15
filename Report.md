@@ -6,7 +6,7 @@
 
 ### Training
 
-For this assignment I trained two Word2Vec models on the Simple English Wikipedia dataset, which has around 241,000 articles. I used the gensim library to do this. Before training I cleaned up the text a bit lowercased everything and stripped out punctuation — then tokenized it using gensim's simple_preprocess function.
+For this assignment I trained two Word2Vec models on the Simple English Wikipedia dataset, which has around 241,800 articles. I used the gensim library to do this. Before training I cleaned up the text a bit lowercased everything and stripped out punctuation — then tokenized it using gensim's simple_preprocess function.
 
 The first model I trained was CBOW (Continuous Bag of Words). The way it works is it looks at the words around a target word and tries to predict what that target word is. It was faster to train, finishing in about 9 minutes. The second model was Skip-gram, which does the opposite, given a word, it tries to predict the words around it. Skip-gram took longer but is supposed to do better with rare words.
 
