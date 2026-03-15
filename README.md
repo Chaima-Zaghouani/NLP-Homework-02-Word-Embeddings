@@ -58,4 +58,4 @@ This project is for educational purposes as part of the NLP course at UM-Flint, 
 
 The Simple English Wikipedia dataset was loaded via the HuggingFace datasets hub. Original source: https://simple.wikipedia.org/wiki/Simple_English_Wikipedia
 
-The IMDb Large Movie Review Dataset is from: Andrew L. Maas, Raymond E. Daly, Peter T. Pham, Dan Huang, Andrew Y. Ng, and Christopher Potts. (2011). "Learning Word Vectors for Sentiment Analysis." The 49th Annual Meeting of the Association for Computational Linguistics (ACL 2011).
+The IMDb Large Movie Review Dataset is from: Andrew L. Maas, Raymond E. Daly, Peter T. Pham, Dan Huang, Andrew Y. Ng, and Christopher Potts. (2011). "Learning Word Vectors for Sentiment Analysis." The 49th Annual Meeting of the Association for Computational Linguistics (ACL 2011). Dataset: https://ai.stanford.edu/~amaas/data/sentiment/aclImdb_v1.tar.gz
