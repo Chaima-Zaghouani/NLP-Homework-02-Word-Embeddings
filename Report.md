@@ -149,7 +149,8 @@ Going into this assignment I thought training Word2Vec would just be a matter of
 
 The bias section surprised me the most. I knew embeddings encode bias but I didn't expect to see it so clearly in the numbers. CBOW trained on Simple English Wikipedia, a clean educational dataset still had a gender-career bias score of 0.73. That made me realize the bias isn't really coming from bad data, it's coming from language itself and how people write about these topics.
 
-The age bias extension was something I added without knowing what to expect. I thought maybe it would show less bias than gender. It didn't all four models showed consistent positive scores. That was unexpected.
+The age bias extension was something I added without knowing what to expect. I thought maybe it would show less bias than gender. It didn’t. All four models showed consistent positive scores. 
+That was unexpected.
 
 The hardest part technically was the numpy/scipy version conflict. gensim and wefe needed different versions and it took some trial and error to find something that worked. The fix ended up being pinning numpy to 1.26.4, scipy to 1.12.0, and gensim to 4.3.3. There was also a WEFE import issue where wefe.runner no longer exists and I had to switch to wefe.utils, plus apply the preprocessor fix mentioned in the assignment notes.
 
