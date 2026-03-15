@@ -19,6 +19,7 @@ On top of my two trained models, I downloaded two pre-trained ones to compare ag
 ### Query Results
 
 I picked 5 queries to run on all 4 models — 2 similarity queries and 3 analogy queries.
+The notebook prints the top 10 nearest neighbors for similarity queries. For readability, only the top 5 results are shown in the tables below.
 
 **Q1 — Most similar to "piano":**
 
