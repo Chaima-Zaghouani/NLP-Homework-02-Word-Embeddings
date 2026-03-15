@@ -1,4 +1,4 @@
-# Report
+# # NLP Homework 2 Report – Word Embeddings
 
 ---
 
@@ -62,7 +62,7 @@ All four got "queen" which is what you'd expect. The pre-trained models were mor
 | GloVe | berlin | 0.81 |
 | fastText | germany. | 0.61 |
 
-Three out of four got "berlin." fastText returned "germany." first which is clearly wrong again the punctuation issue with subwords. GloVe was very confident here at 0.81.
+Three of the four models returned "berlin." fastText instead returned "germany." as its top result, which is clearly incorrect. This likely happens because of fastText’s subword tokenization, which sometimes produces tokens with punctuation.
 
 **Q5 — son - boy + girl:**
 
