@@ -21,7 +21,7 @@ The version pinning for numpy, scipy, and gensim is important, I ran into confli
 ## What the Notebook Does
 
 ### 1. Load the Dataset
-Downloads Simple English Wikipedia from HuggingFace (about 241,000 articles). Nothing special here, just loading the data and checking it looks right.
+Downloads Simple English Wikipedia from HuggingFace (about 241,800 articles). Nothing special here, just loading the data and checking it looks right.
 
 ### 2. Preprocess
 Lowercases the text and removes punctuation, then tokenizes it. This runs for a few minutes.
