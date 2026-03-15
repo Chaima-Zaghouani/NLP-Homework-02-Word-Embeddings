@@ -49,6 +49,7 @@ See `Report.md` for the full written report covering embeddings, bias analysis, 
 
 Chaima Zaghouani
 Email: chaimaza@umich.edu
+
 GitHub: @Chaima-Zaghouani
 
 ## License & Copyright
